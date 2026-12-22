@@ -24,7 +24,6 @@ jobs:
           file=$(find . -maxdepth 3 -name settings.gradle | head -n 1)
           if [ -z "$file" ]; then
             echo "::error::settings.gradle not found"
-            ls -R | head -n 50
             exit 1
           fi
           echo "dir=$(dirname "$file")" >> "$GITHUB_OUTPUT"
